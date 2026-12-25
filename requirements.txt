@@ -1,0 +1,35 @@
+# ============================================================
+# Projet : Prédiction du défaut de crédit (TP Master 2 / ESATIC)
+# Python requis : 3.11
+# ============================================================
+
+# --- Manipulation de données ---
+numpy==1.26.4
+pandas==2.2.2
+
+# --- Visualisation ---
+matplotlib==3.8.4
+seaborn==0.13.2
+
+# --- Machine Learning ---
+scikit-learn==1.4.2
+xgboost==2.0.3
+imbalanced-learn==0.12.3
+
+# --- Interprétabilité ---
+shap==0.45.1
+
+# --- Suivi d'expériences ---
+mlflow==2.13.0
+
+# --- Déploiement ---
+flask==3.0.3
+streamlit==1.35.0
+
+# --- Notebooks ---
+jupyter==1.0.0
+ipykernel==6.29.4
+
+# --- Utilitaires ---
+joblib==1.4.2
+python-dotenv==1.0.1
